@@ -1,3 +1,7 @@
+
+![image](https://github.com/nayjk/NighthormPHP/assets/98636064/ecccb705-3789-4654-9f85-904849acffae)
+
+
 [Ссылка на Техническое задание на Яндекс Диске](https://disk.yandex.ru/i/Ycisle4snBXNqA)
 
 # Введение
